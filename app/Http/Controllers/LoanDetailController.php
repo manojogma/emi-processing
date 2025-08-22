@@ -13,7 +13,7 @@ class LoanDetailController extends Controller
     public function index()
     {
         $loans = LoanDetail::all();
-        return view('loan_details.index', compact('loans'));
+        return view('loan_details.index', compact('loans')); 
     }
 
     public function processPage()
